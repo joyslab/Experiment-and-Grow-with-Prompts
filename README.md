@@ -1,6 +1,3 @@
-
-# Self Study Prompts
-
 A collection of AI prompts for structured self-learning, skill development, and career growth.
 
 ## Table of Contents
