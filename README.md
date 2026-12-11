@@ -3,7 +3,7 @@ A collection of AI prompts for structured self-learning, skill development, and 
 ## Table of Contents
 
 1. [Self Study Prompt](#self-study-prompt)
-2. [More Soon](#more-soon)
+2. [Exploded view of Devices](#exploded-view)
 
 ---
 
@@ -68,6 +68,20 @@ Update the chart as I continue learning.
 
 ---
 
-## More Soon
+## Exploded view of Devices
+
+```text
+Create a high-quality, cinematic 3D exploded-view technical infographic of [DEVICE / MACHINE NAME].
+
+- Show all major components physically separated, floating individually with clear gaps.
+- Maintain accurate, realistic parts, correct proportions, and logical assembly order.
+- No invented, duplicated, unrelated, or extra components.
+- Label only 10 essential parts using short names and clean leader lines.
+- Keep the device large, sharply focused, and visually dominant.
+- Use a dark, softly blurred sci-fi laboratory background with subtle cyan/blue lighting.
+- Avoid excessive glow, visual clutter, and unnecessary text.
+
+Priority: Technical accuracy, clearly separated components, and easy visual understanding. Cinematic realism comes second.
+```
 
 *More prompts will be added soon.*
