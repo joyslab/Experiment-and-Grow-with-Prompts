@@ -3,7 +3,7 @@ A collection of AI prompts for structured self-learning, skill development, and 
 ## Table of Contents
 
 1. [Self Study Prompt](#self-study-prompt)
-2. [Exploded view of Devices](#exploded-view)
+2. [Exploded view of Devices](#exploded-view-of-devices)
 
 ---
 
