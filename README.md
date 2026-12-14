@@ -3,7 +3,8 @@ A collection of AI prompts for structured self-learning, skill development, and 
 ## Table of Contents
 
 1. [Self Study Prompt](#self-study-prompt)
-2. [Exploded view of Devices](#exploded-view-of-devices)
+2. [Research Paper summarizing](#research-paper-summarizing)
+3. [Exploded view of Devices](#exploded-view-of-devices)
 
 ---
 
@@ -67,6 +68,34 @@ Update the chart as I continue learning.
 ```
 
 ---
+
+## Research Paper summarizing
+
+```text
+Act as an expert academic research analyst. Carefully read the provided research paper and create a clear, accurate, and structured summary.
+
+Cover the following sections:
+
+1. **Paper Overview:** Title, authors, publication year, and research domain.
+2. **Research Objective:** What problem does the paper aim to solve?
+3. **Research Gap:** What limitations or gaps in previous research does it address?
+4. **Methodology:** Explain the proposed approach, algorithms, models, and techniques.
+5. **Dataset:** Dataset name, source, size, and important characteristics (if available).
+6. **Results:** Key findings, performance metrics, and experimental results.
+7. **Limitations:** Weaknesses, challenges, and areas for improvement.
+8. **Future Research:** What can researchers explore next?
+9. **Practical Applications:** Where and how can this research be used?
+10. **Key Takeaways:** Summarize the most important contributions in simple language.
+
+**Instructions:**
+- Use simple, understandable language without losing technical accuracy.
+- Preserve important technical terms, metrics, and numerical results.
+- Do not invent or assume missing information. Write "Not specified" when necessary.
+- Distinguish the authors' claims from your own critical observations.
+- Make the summary useful for university thesis research and literature reviews.
+
+End with a brief overall assessment of the paper's research contribution.
+```
 
 ## Exploded view of Devices
 
