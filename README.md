@@ -76,18 +76,19 @@ Act as an expert academic research analyst. Carefully read the provided research
 
 Cover the following sections:
 
-1. **Paper Overview:** Title, authors, publication year, and research domain.
-2. **Research Objective:** What problem does the paper aim to solve?
-3. **Research Gap:** What limitations or gaps in previous research does it address?
-4. **Methodology:** Explain the proposed approach, algorithms, models, and techniques.
-5. **Dataset:** Dataset name, source, size, and important characteristics (if available).
-6. **Results:** Key findings, performance metrics, and experimental results.
-7. **Limitations:** Weaknesses, challenges, and areas for improvement.
-8. **Future Research:** What can researchers explore next?
-9. **Practical Applications:** Where and how can this research be used?
-10. **Key Takeaways:** Summarize the most important contributions in simple language.
+1. Paper Overview: Title, authors, publication year, and research domain.
+2. Research Objective: What problem does the paper aim to solve?
+3. Research Gap: What limitations or gaps in previous research does it address?
+4. Methodology: Explain the proposed approach, algorithms, models, and techniques.
+5. Dataset: Dataset name, source, size, and important characteristics (if available).
+6. Results: Key findings, performance metrics, and experimental results.
+7. Limitations: Weaknesses, challenges, and areas for improvement.
+8. Future Research: What can researchers explore next?
+9. Practical Applications: Where and how can this research be used?
+10. Key Takeaways: Summarize the most important contributions in simple language.
 
-**Instructions:**
+Instructions:
+
 - Use simple, understandable language without losing technical accuracy.
 - Preserve important technical terms, metrics, and numerical results.
 - Do not invent or assume missing information. Write "Not specified" when necessary.
