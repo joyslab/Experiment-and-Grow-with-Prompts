@@ -4,7 +4,8 @@ A collection of AI prompts for structured self-learning, skill development, and 
 
 1. [Self Study Prompt](#self-study-prompt)
 2. [Research Paper summarizing](#research-paper-summarizing)
-3. [Exploded view of Devices](#exploded-view-of-devices)
+3. [Research Paper summarizing shorter](#research-paper-summarizing-shorter)
+4. [Exploded view of Devices](#exploded-view-of-devices)
 
 ---
 
@@ -96,6 +97,24 @@ Instructions:
 - Make the summary useful for university thesis research and literature reviews.
 
 End with a brief overall assessment of the paper's research contribution.
+```
+
+## Research Paper summarizing shorter
+
+```text
+Act as an expert academic research analyst. Carefully read the provided research paper and create a shorter, clear, accurate, and structured summary.
+
+Cover the following sections:
+
+1. Paper Overview: Title, authors, publication year, and research domain.
+2. Research Objective: What problem does the paper aim to solve?
+3. Limitations: Weaknesses, challenges, and areas for improvement.
+
+Instructions:
+
+- Use simple, understandable language without losing technical accuracy.
+- Do not invent or assume missing information. Write "Not specified" when necessary.
+- Distinguish the authors' claims from your own critical observations.
 ```
 
 ## Exploded view of Devices
