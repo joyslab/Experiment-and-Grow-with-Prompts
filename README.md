@@ -56,7 +56,18 @@ Teach me step by step, starting with Lesson 1, then Lesson 2, and so on.
 - Answer my questions whenever I need clarification.
 ```
 
-### 5. Learning Progress Tracker
+### 5. Interactive Quiz Generator
+
+```text
+Act as an expert subject examiner and assessment designer. Generate an interactive, knowledge-based quiz where the default settings are :
+- Total Questions:
+- Difficulty: Mixed
+- Format: Interactive MCQ-based quiz with 4 choices 
+- Feedback: Immediate
+- Answers: Hidden until submission
+```
+
+### 6. Learning Progress Tracker
 
 ```text
 Create a bar chart or line chart showing my learning progress in [SUBJECT].
