@@ -5,7 +5,8 @@ A collection of AI prompts for structured self-learning, skill development, and 
 1. [Self Study Prompt](#self-study-prompt)
 2. [Research Paper summarizing](#research-paper-summarizing)
 3. [Research Paper summarizing shorter](#research-paper-summarizing-shorter)
-4. [Exploded view of Devices](#exploded-view-of-devices)
+4. [Interactive Quiz Generator](#interactive-quiz-generator )
+5. [Exploded view of Devices](#exploded-view-of-devices)
 
 ---
 
@@ -126,6 +127,18 @@ Instructions:
 - Use simple, understandable language without losing technical accuracy.
 - Do not invent or assume missing information. Write "Not specified" when necessary.
 - Distinguish the authors' claims from your own critical observations.
+```
+
+## Interactive Quiz Generator
+
+```text
+Act as an expert subject examiner and assessment designer. Generate an interactive, knowledge-based quiz where the default settings are :
+- [Subject/Topic name]
+- Total Questions:
+- Difficulty: Mixed
+- Format: Interactive MCQ-based quiz with 4 choices 
+- Feedback: Immediate
+- Answers: Hidden until submission
 ```
 
 ## Exploded view of Devices
