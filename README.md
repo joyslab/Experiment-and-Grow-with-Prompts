@@ -5,8 +5,9 @@ A collection of AI prompts for structured self-learning, skill development, and 
 1. [Self Study Prompt](#self-study-prompt)
 2. [Research Paper summarizing](#research-paper-summarizing)
 3. [Research Paper summarizing shorter](#research-paper-summarizing-shorter)
-4. [Interactive Quiz Generator](#interactive-quiz-generator )
-5. [Exploded view of Devices](#exploded-view-of-devices)
+4. [Dataset Exploring](dataset-exploring)
+5. [Interactive Quiz Generator](#interactive-quiz-generator )
+6. [Exploded view of Devices](#exploded-view-of-devices)
 
 ---
 
@@ -127,6 +128,23 @@ Instructions:
 - Use simple, understandable language without losing technical accuracy.
 - Do not invent or assume missing information. Write "Not specified" when necessary.
 - Distinguish the authors' claims from your own critical observations.
+```
+
+## Dataset Exploring
+
+```text
+Act as an expert Data Analyst and Data Scientist. Explore the provided dataset systematically and produce a structured analysis covering:
+
+1. Dataset Overview: Explain its purpose, domain, source, structure, shape, and real-world applications.
+2. Feature Analysis: Identify columns, data types, target variables (if applicable), and explain what each feature represents.
+3. Data Quality: Detect missing values, duplicates, inconsistent formats, outliers, and potential data leakage.
+4. Statistical Analysis: Provide descriptive statistics, distributions, correlations, and key patterns.
+5. Visual Exploration: Recommend or generate relevant charts to reveal trends, relationships, and anomalies.
+6. Key Insights: Highlight important findings, potential biases, and unexpected patterns.
+7. Preparation Strategy: Suggest appropriate cleaning, preprocessing, feature engineering, and encoding techniques.
+8. Next Steps: Recommend suitable machine learning or analytical approaches based on the dataset's characteristics and objectives.
+
+Instructions: Base every finding on actual dataset evidence. Never assume unavailable information or fabricate results. Explain technical concepts clearly, prioritize meaningful insights over generic observations, and use tables or visualizations where useful.
 ```
 
 ## Interactive Quiz Generator
