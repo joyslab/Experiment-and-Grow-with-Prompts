@@ -5,7 +5,7 @@ A collection of AI prompts for structured self-learning, skill development, and 
 1. [Self Study Prompt](#self-study-prompt)
 2. [Research Paper summarizing](#research-paper-summarizing)
 3. [Research Paper summarizing shorter](#research-paper-summarizing-shorter)
-4. [Dataset Exploring](dataset-exploring)
+4. [Dataset Exploring](#dataset-exploring)
 5. [Interactive Quiz Generator](#interactive-quiz-generator )
 6. [Exploded view of Devices](#exploded-view-of-devices)
 
